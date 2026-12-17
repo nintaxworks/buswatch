@@ -1,24 +1,5 @@
 {
   "next_id": 3,
-  "offset": 357855120,
-  "watches": [
-    {
-      "date": "2027-01-13",
-      "from": "Chennai",
-      "from_code": "STF17D51",
-      "id": 1,
-      "last_summary": "2026-12-14",
-      "to": "Kumbakonam",
-      "to_code": "STF3OEL178"
-    },
-    {
-      "date": "2027-01-17",
-      "from": "Kumbakonam",
-      "from_code": "STF3OEL178",
-      "id": 2,
-      "last_summary": "2026-12-14",
-      "to": "Chennai",
-      "to_code": "STF17D51"
-    }
-  ]
+  "offset": 357855121,
+  "watches": []
 }
